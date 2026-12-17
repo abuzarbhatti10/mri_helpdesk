@@ -1,0 +1,9 @@
+{
+  "facts_correct": 0.964,
+  "retrieval_recall": 1.0,
+  "agent_task_success": 0.75,
+  "correct_refusals": "4/6",
+  "eval_questions": 34,
+  "agent_runs": 24,
+  "embedder": "minilm"
+}
