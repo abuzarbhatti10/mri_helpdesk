@@ -1,0 +1,5 @@
+Glossary
+p50 latency: half of the requests are faster than this value.
+p95 latency: 95 percent of the requests are faster than this value.
+Glioma, meningioma, pituitary: tumor classes the model can predict. notumor: no tumor class.
+REFER: priority review by a doctor is suggested. ROUTINE: no urgent signal found.

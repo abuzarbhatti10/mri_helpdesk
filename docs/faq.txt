@@ -1,0 +1,10 @@
+Frequently asked questions
+
+Q: Who should I contact if something does not work?
+A: Contact the project team. Include the endpoint, the HTTP status code and the time of the call.
+
+Q: Is the API a replacement for a radiologist?
+A: No. It is decision support. See the clinical safety notice.
+
+Q: Does the API keep my images?
+A: Images are processed in memory for the request. See the privacy policy.

@@ -1,0 +1,8 @@
+streamlit
+openai
+mcp==2.2.0
+fastembed
+numpy
+pandas
+pypdf
+scikit-learn
