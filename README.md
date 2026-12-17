@@ -1,13 +1,13 @@
-MRI Screening API Help Desk (Project 3 MVP)
+# MRI Screening API Help Desk (Project 3 MVP)
 
-Team: M. Abuzar Shoukat, Nosharwan Khan
+## Team: M. Abuzar Shoukat, Nosharwan Khan
 
 A chat help desk for the brain tumor MRI Screening API. It combines our Week 10 hybrid retrieval (dense + BM25 + Reciprocal Rank Fusion) with our Week 11 MCP agent. It answers with sources, says "I could not find that in the documents" when the documents are silent, and asks the user to press Confirm before it opens a support ticket (tickets are a demo, kept in memory only).
 
-Run
+## Run
 pip install -r requirements.txt
-# create .streamlit/secrets.toml (see .streamlit/secrets.toml.example) with:
-# LLM_API_KEY = "your-groq-key"
+create .streamlit/secrets.toml (see .streamlit/secrets.toml.example) with:
+LLM_API_KEY = "your-groq-key"
 streamlit run app.py
 
 Model: openai/gpt-oss-20b on Groq. The first question is slow because the embedding model downloads. The key is never stored in this repo.
@@ -15,7 +15,7 @@ Model: openai/gpt-oss-20b on Groq. The first question is slow because the embedd
 Evaluation: python eval.py (needs the same key). Analysis: open lab12_analysis.ipynb.
 
 Week 12: MVP and User Testing (team)
-App: [link or "run instructions above"]
+App: http://localhost:8501/
 Riskiest assumption: a student integrating the API can get a correct answer with its source from the help desk, without reading the documents.
 Users: 5 [group, e.g. CS students]; consent recorded; sessions [dates]
 Task success: T1 [x/5, interval], T2 [x/5, interval], T3 [x/5, interval]; SUS mean [x]
